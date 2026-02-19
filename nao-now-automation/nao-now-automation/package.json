@@ -1,0 +1,22 @@
+{
+  "name": "nao-now-automation",
+  "version": "1.0.0",
+  "description": "Automation project for NAO NOW Student Login using Playwright POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:allure": "npx playwright test && allure generate allure-results -o allure-report --clean",
+    "test:headless": "npx playwright test --headed=false",
+    "report:generate": "allure generate allure-results -o allure-report --clean",
+    "report:open": "allure open allure-report",
+    "postinstall": "npx playwright install chromium 2>/dev/null || true"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.5"
+  }
+}
